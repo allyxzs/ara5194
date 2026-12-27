@@ -1,0 +1,33 @@
+{
+ "n": 5194,
+ "name": "Digital Farming Games Curator",
+ "function": "digital farming games curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#caffbf",
+ "layout": "coop",
+ "port": 51940,
+ "defaults": [
+  46.0,
+  11.5,
+  2.0,
+  9.0
+ ],
+ "result": [
+  34.5,
+  3.83,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (digital farm seasons)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 98 V58 M60 58 q-22 2-26-20 q20-2 26 12 M60 52 q22 2 26-20 q-20-2-26 12\" fill=\"none\" stroke=\"#caffbf\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M24 98 h72 M32 108 h56\" stroke=\"#caffbf\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"28\" r=\"9\" fill=\"none\" stroke=\"#caffbf\" stroke-width=\"5\"/></svg>"
+}
